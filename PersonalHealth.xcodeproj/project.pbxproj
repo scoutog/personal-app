@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* PersonalHealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000021 /* PersonalHealthApp.swift */; };
+		A00000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000022 /* RootView.swift */; };
+		A00000000000000000000003 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000023 /* OnboardingView.swift */; };
+		A00000000000000000000004 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000024 /* DashboardView.swift */; };
+		A00000000000000000000005 /* MetricDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000025 /* MetricDetailView.swift */; };
+		A00000000000000000000006 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000026 /* AppViewModel.swift */; };
+		A00000000000000000000007 /* MetricModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000027 /* MetricModels.swift */; };
+		A00000000000000000000008 /* HealthDataProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000028 /* HealthDataProviding.swift */; };
+		A00000000000000000000009 /* HealthKitDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000029 /* HealthKitDataProvider.swift */; };
+		A0000000000000000000000A /* LocalHealthCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002A /* LocalHealthCache.swift */; };
+		A0000000000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002B /* Assets.xcassets */; };
+		A0000000000000000000000C /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000040 /* HealthKit.framework */; };
+		A0000000000000000000000D /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000041 /* Charts.framework */; };
+		A0000000000000000000000E /* PersonalHealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000031 /* PersonalHealthTests.swift */; };
+		A0000000000000000000000F /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000042 /* XCTest.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00000000000000000000050 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000060 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000071;
+			remoteInfo = PersonalHealth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000011 /* PersonalHealth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PersonalHealth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000012 /* PersonalHealthTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PersonalHealthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000021 /* PersonalHealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalHealthApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000022 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A00000000000000000000023 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A00000000000000000000024 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A00000000000000000000025 /* MetricDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricDetailView.swift; sourceTree = "<group>"; };
+		A00000000000000000000026 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		A00000000000000000000027 /* MetricModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricModels.swift; sourceTree = "<group>"; };
+		A00000000000000000000028 /* HealthDataProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataProviding.swift; sourceTree = "<group>"; };
+		A00000000000000000000029 /* HealthKitDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitDataProvider.swift; sourceTree = "<group>"; };
+		A0000000000000000000002A /* LocalHealthCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalHealthCache.swift; sourceTree = "<group>"; };
+		A0000000000000000000002B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A0000000000000000000002C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A0000000000000000000002D /* PersonalHealth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PersonalHealth.entitlements; sourceTree = "<group>"; };
+		A00000000000000000000031 /* PersonalHealthTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalHealthTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000040 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		A00000000000000000000041 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
+		A00000000000000000000042 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		A00000000000000000000043 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000044 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000061 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000C /* HealthKit.framework in Frameworks */,
+				A0000000000000000000000D /* Charts.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000062 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000F /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000070 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000072 /* PersonalHealth */,
+				A00000000000000000000073 /* PersonalHealthTests */,
+				A00000000000000000000074 /* Frameworks */,
+				A00000000000000000000075 /* Products */,
+				A00000000000000000000043 /* README.md */,
+				A00000000000000000000044 /* .gitignore */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000072 /* PersonalHealth */ = {
+			isa = PBXGroup;
+			path = PersonalHealth;
+			sourceTree = "<group>";
+			children = (
+				A00000000000000000000021 /* PersonalHealthApp.swift */,
+				A00000000000000000000022 /* RootView.swift */,
+				A00000000000000000000023 /* OnboardingView.swift */,
+				A00000000000000000000024 /* DashboardView.swift */,
+				A00000000000000000000025 /* MetricDetailView.swift */,
+				A00000000000000000000026 /* AppViewModel.swift */,
+				A00000000000000000000027 /* MetricModels.swift */,
+				A00000000000000000000028 /* HealthDataProviding.swift */,
+				A00000000000000000000029 /* HealthKitDataProvider.swift */,
+				A0000000000000000000002A /* LocalHealthCache.swift */,
+				A0000000000000000000002B /* Assets.xcassets */,
+				A0000000000000000000002C /* Info.plist */,
+				A0000000000000000000002D /* PersonalHealth.entitlements */,
+			);
+		};
+		A00000000000000000000073 /* PersonalHealthTests */ = {
+			isa = PBXGroup;
+			path = PersonalHealthTests;
+			sourceTree = "<group>";
+			children = (
+				A00000000000000000000031 /* PersonalHealthTests.swift */,
+			);
+		};
+		A00000000000000000000074 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000040 /* HealthKit.framework */,
+				A00000000000000000000041 /* Charts.framework */,
+				A00000000000000000000042 /* XCTest.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000075 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000011 /* PersonalHealth.app */,
+				A00000000000000000000012 /* PersonalHealthTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000071 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000081 /* Build configuration list for PBXNativeTarget "PersonalHealth" */;
+			buildPhases = (
+				A00000000000000000000063 /* Sources */,
+				A00000000000000000000061 /* Frameworks */,
+				A00000000000000000000064 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PersonalHealth;
+			productName = PersonalHealth;
+			productReference = A00000000000000000000011 /* PersonalHealth.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000076 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000082 /* Build configuration list for PBXNativeTarget "PersonalHealthTests" */;
+			buildPhases = (
+				A00000000000000000000065 /* Sources */,
+				A00000000000000000000062 /* Frameworks */,
+				A00000000000000000000066 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A00000000000000000000077 /* PBXTargetDependency */,
+			);
+			name = PersonalHealthTests;
+			productName = PersonalHealthTests;
+			productReference = A00000000000000000000012 /* PersonalHealthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000060 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					A00000000000000000000071 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					A00000000000000000000076 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = A00000000000000000000071;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000080 /* Build configuration list for PBXProject "PersonalHealth" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000070;
+			productRefGroup = A00000000000000000000075 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000071 /* PersonalHealth */,
+				A00000000000000000000076 /* PersonalHealthTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000064 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000066 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000063 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* PersonalHealthApp.swift in Sources */,
+				A00000000000000000000002 /* RootView.swift in Sources */,
+				A00000000000000000000003 /* OnboardingView.swift in Sources */,
+				A00000000000000000000004 /* DashboardView.swift in Sources */,
+				A00000000000000000000005 /* MetricDetailView.swift in Sources */,
+				A00000000000000000000006 /* AppViewModel.swift in Sources */,
+				A00000000000000000000007 /* MetricModels.swift in Sources */,
+				A00000000000000000000008 /* HealthDataProviding.swift in Sources */,
+				A00000000000000000000009 /* HealthKitDataProvider.swift in Sources */,
+				A0000000000000000000000A /* LocalHealthCache.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000065 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000E /* PersonalHealthTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00000000000000000000077 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00000000000000000000071 /* PersonalHealth */;
+			targetProxy = A00000000000000000000050 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000090 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000091 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PersonalHealth/PersonalHealth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PersonalHealth/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scout.PersonalHealth;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000093 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PersonalHealth/PersonalHealth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PersonalHealth/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scout.PersonalHealth;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00000000000000000000094 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/Frameworks",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scout.PersonalHealthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PersonalHealth.app/PersonalHealth";
+			};
+			name = Debug;
+		};
+		A00000000000000000000095 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/Frameworks",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scout.PersonalHealthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PersonalHealth.app/PersonalHealth";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000080 /* Build configuration list for PBXProject "PersonalHealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000090 /* Debug */,
+				A00000000000000000000091 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000081 /* Build configuration list for PBXNativeTarget "PersonalHealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000092 /* Debug */,
+				A00000000000000000000093 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000082 /* Build configuration list for PBXNativeTarget "PersonalHealthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000094 /* Debug */,
+				A00000000000000000000095 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000060 /* Project object */;
+}
